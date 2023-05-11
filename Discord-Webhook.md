@@ -49,3 +49,5 @@ Do not show your webhook URL here, other can abuse with this URL
 But use secret name `WEBHOOK_URL`
 
 ### Also don't forgot to edit `./.github/workflows/gradle.yml`
+
+### https://github.com/zvyap/hoyoverse-github-action-daily-checkin/#check-is-it-working also will help
