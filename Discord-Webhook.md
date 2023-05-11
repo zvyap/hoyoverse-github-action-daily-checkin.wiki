@@ -1,3 +1,7 @@
+# Preview
+![image](https://github.com/zvyap/hoyoverse-github-action-daily-checkin/assets/52874570/55a773d4-22b0-4725-84b4-1c75c135f256)
+
+
 # A short tutorial, you need a basic to create Discord Webhook [[Official Article]](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
 * Get the URL of the webhook
