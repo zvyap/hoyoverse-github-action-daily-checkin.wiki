@@ -47,3 +47,5 @@ Do not show your webhook URL here, other can abuse with this URL
 ## Add your secret (webhook URL)
 [FOLLOW THIS](https://github.com/zvyap/hoyoverse-github-action-daily-checkin/#put-the-token-into-github-last-step)
 But use secret name `WEBHOOK_URL`
+
+### Also don't forgot to edit `./.github/workflows/gradle.yml`
